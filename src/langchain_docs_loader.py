@@ -7,9 +7,9 @@ from typing import Any, Generator, List
 import requests
 import tiktoken
 from bs4 import BeautifulSoup, Doctype, NavigableString, SoupStrainer, Tag
-from langchain.document_loaders.base import BaseLoader
-from langchain.schema import Document
-from langchain.text_splitter import Language, RecursiveCharacterTextSplitter
+from langchain_classic.document_loaders.base import BaseLoader
+from langchain_classic.schema import Document
+from langchain_classic.text_splitter import Language, RecursiveCharacterTextSplitter
 from tenacity import retry, stop_after_attempt, wait_random_exponential
 
 
